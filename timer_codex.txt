@@ -1,6 +1,3 @@
-2026-11-20 05:00 | risultato: WORK OK
-2026-11-20 10:01 | risultato: WORK OK
-2026-11-20 14:57 | risultato: WORK OK
 2026-11-21 10:02 | risultato: WORK OK
 2026-11-22 09:56 | risultato: WORK OK
 2026-11-23 04:55 | risultato: WORK OK
@@ -19,3 +16,4 @@
 2026-11-27 14:57 | risultato: WORK OK
 2026-11-28 10:05 | risultato: WORK OK
 2026-11-29 09:56 | risultato: WORK OK
+2026-11-30 04:57 | risultato: WORK OK
